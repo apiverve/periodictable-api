@@ -98,7 +98,7 @@ class PeriodictableDataElementsItem {
   num? electronAffinity;
   num? electronegativityPauling;
   List<num>? ionizationEnergies;
-  String? cpk-hex;
+  String? cpkHex;
   String? block;
 
   PeriodictableDataElementsItem({
@@ -129,7 +129,7 @@ class PeriodictableDataElementsItem {
     this.electronAffinity,
     this.electronegativityPauling,
     this.ionizationEnergies,
-    this.cpk-hex,
+    this.cpkHex,
     this.block,
   });
 
@@ -161,7 +161,7 @@ class PeriodictableDataElementsItem {
       electronAffinity: json['electron_affinity'],
       electronegativityPauling: json['electronegativity_pauling'],
       ionizationEnergies: (json['ionization_energies'] as List?)?.cast<num>(),
-      cpk-hex: json['cpk-hex'],
+      cpkHex: json['cpk-hex'],
       block: json['block'],
     );
 }

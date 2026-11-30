@@ -49,7 +49,7 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/periodictable?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [name] (required) - The name of the chemical element to get information about
+/// * [name] (required) - The name of the chemical element to get information about. US and IUPAC spellings (aluminum or aluminium, cesium or caesium, sulfur or sulphur) and atomic numbers (26) are accepted
 class PeriodictableClient {
   final String apiKey;
   final String baseUrl;
