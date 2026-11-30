@@ -29,7 +29,10 @@ paths:
           schema:
             type: string
           required: true
-          description: The name of the chemical element to get information about
+          description: >-
+            The name of the chemical element to get information about. US and
+            IUPAC spellings (aluminum or aluminium, cesium or caesium, sulfur or
+            sulphur) and atomic numbers (26) are accepted
           example: hydrogen
       responses:
         '200':
