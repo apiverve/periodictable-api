@@ -11,7 +11,7 @@ namespace APIVerve.API.PeriodicTable
     public class PeriodicTableQueryOptions
     {
         /// <summary>
-        /// The name of the chemical element to get information about
+        /// The name of the chemical element to get information about. US and IUPAC spellings (aluminum or aluminium, cesium or caesium, sulfur or sulphur) and atomic numbers (26) are accepted
         /// </summary>
         [JsonProperty("name")]
         public string Name { get; set; }
